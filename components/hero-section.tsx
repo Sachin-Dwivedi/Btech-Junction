@@ -4,7 +4,7 @@ export function HeroSection() {
   return (
     <section className="bg-gradient-to-br from-white to-sky-50 py-20">
       <div className="container mx-auto px-4">
-        <div className="flex flex-col lg:flex-row items-center gap-12">
+        <div className="flex flex-col-reverse lg:flex-row items-center gap-12">
           {/* Left side - Tagline */}
           <div className="flex-1 text-center lg:text-left">
             <blockquote className="text-4xl lg:text-5xl font-bold text-slate-800 leading-tight mb-6">
